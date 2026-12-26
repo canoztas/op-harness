@@ -1,0 +1,22 @@
+# local-only runtime data, never commit
+.op/
+raw.log
+state.json
+last.out
+loot/
+report.md
+notes/
+
+# secrets / connection material
+*.ovpn
+*.pub
+*.key
+id_rsa*
+
+# python
+__pycache__/
+*.pyc
+
+# os
+.DS_Store
+Thumbs.db

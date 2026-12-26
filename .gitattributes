@@ -1,0 +1,2 @@
+# These are Linux tools; keep LF endings so shebangs and scripts work after clone.
+* text=auto eol=lf

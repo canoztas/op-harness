@@ -1,0 +1,12 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|Read|Grep|Glob|Edit|Write|NotebookEdit|WebFetch|WebSearch",
+        "hooks": [
+          { "type": "command", "command": "python3 \"$HOME/lab/bin/guard.py\"" }
+        ]
+      }
+    ]
+  }
+}
